@@ -24,7 +24,9 @@ output/
 # 对外打包清单（内部使用）
 对外打包内容.md
 
-# 图谱 PDF：受版权保护且体积大，使用者需自备
+# 图谱 PDF：受版权保护且体积大，使用者需自备（严禁任何 PDF 入库）
+*.pdf
+*.PDF
 resources/Paxinos脑图谱(第五版)-示意图.pdf
 Paxinos脑图谱/
 
